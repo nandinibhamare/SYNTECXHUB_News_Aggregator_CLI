@@ -1,0 +1,141 @@
+2026-07-14 22:09:15,326 | INFO | Application Started
+2026-07-14 22:09:15,327 | WARNING | This is a warning
+2026-07-14 22:09:15,327 | ERROR | This is an error
+2026-07-14 22:17:36,717 | INFO | 2 articles saved into database.
+2026-07-14 22:23:07,386 | INFO | News exported to JSON: d:\Programming\News_Aggregator_CLI\data\news.json
+2026-07-14 22:30:59,889 | INFO | News exported to Excel : d:\Programming\News_Aggregator_CLI\data\news.xlsx
+2026-07-14 22:35:20,894 | WARNING | NewsAPI Key not configured.
+2026-07-14 22:35:57,633 | WARNING | NewsAPI Key not configured.
+2026-07-14 22:38:00,066 | WARNING | NewsAPI Key not configured.
+2026-07-14 22:46:04,014 | INFO | Request Successful (Attempt 1)
+2026-07-14 22:47:54,467 | INFO | Request Successful (Attempt 1)
+2026-07-14 23:07:15,876 | INFO | Application Started
+2026-07-14 23:07:22,929 | INFO | Fetching latest news...
+2026-07-14 23:07:22,930 | INFO | Fetching news from BBC
+2026-07-14 23:07:24,381 | INFO | Scraping allowed: https://feeds.bbci.co.uk/news/rss.xml
+2026-07-14 23:07:25,610 | INFO | Request Successful (Attempt 1)
+2026-07-14 23:07:25,663 | INFO | Fetching news from Reuters
+2026-07-14 23:07:25,841 | ERROR | Robots Checker Error: <urlopen error [Errno 11001] getaddrinfo failed>
+2026-07-14 23:07:25,842 | WARNING | Skipping Reuters because scraping is not allowed.
+2026-07-14 23:07:25,842 | INFO | Fetching news from CNN
+2026-07-14 23:07:26,971 | INFO | Scraping allowed: http://rss.cnn.com/rss/edition.rss
+2026-07-14 23:07:28,424 | INFO | Request Successful (Attempt 1)
+2026-07-14 23:07:28,480 | INFO | Fetched 88 articles.
+2026-07-14 23:07:28,490 | INFO | Remaining after deduplication : 88
+2026-07-14 23:07:28,498 | INFO | 88 articles saved into database.
+2026-07-14 23:09:00,181 | INFO | Application Started
+2026-07-14 23:09:21,578 | INFO | Application Started
+2026-07-14 23:09:26,535 | INFO | Fetching latest news...
+2026-07-14 23:09:26,536 | INFO | Fetching news from BBC
+2026-07-14 23:09:27,064 | INFO | Scraping allowed: https://feeds.bbci.co.uk/news/rss.xml
+2026-07-14 23:09:27,802 | INFO | Request Successful (Attempt 1)
+2026-07-14 23:09:27,831 | INFO | Fetching news from Reuters
+2026-07-14 23:09:27,899 | ERROR | Robots Checker Error: <urlopen error [Errno 11001] getaddrinfo failed>
+2026-07-14 23:09:27,900 | WARNING | Skipping Reuters because scraping is not allowed.
+2026-07-14 23:09:27,900 | INFO | Fetching news from CNN
+2026-07-14 23:09:29,090 | INFO | Scraping allowed: http://rss.cnn.com/rss/edition.rss
+2026-07-14 23:09:30,106 | INFO | Request Successful (Attempt 1)
+2026-07-14 23:09:30,148 | INFO | Fetched 88 articles.
+2026-07-14 23:09:30,148 | INFO | Remaining after deduplication : 88
+2026-07-14 23:09:30,166 | INFO | 1 articles saved into database.
+2026-07-15 10:02:28,630 | INFO | Application Started
+2026-07-15 10:02:33,074 | INFO | Fetching latest news...
+2026-07-15 10:02:33,074 | INFO | Fetching news from BBC
+2026-07-15 10:02:35,842 | INFO | Scraping allowed: https://feeds.bbci.co.uk/news/rss.xml
+2026-07-15 10:02:36,645 | INFO | Request Successful (Attempt 1)
+2026-07-15 10:02:36,667 | INFO | Fetching news from Reuters
+2026-07-15 10:02:36,734 | ERROR | Robots Checker Error: <urlopen error [Errno 11001] getaddrinfo failed>
+2026-07-15 10:02:36,735 | WARNING | Skipping Reuters because scraping is not allowed.
+2026-07-15 10:02:36,735 | INFO | Fetching news from CNN
+2026-07-15 10:02:37,709 | INFO | Scraping allowed: http://rss.cnn.com/rss/edition.rss
+2026-07-15 10:02:38,918 | INFO | Request Successful (Attempt 1)
+2026-07-15 10:02:38,945 | INFO | Fetched 92 articles.
+2026-07-15 10:02:38,948 | INFO | Remaining after deduplication : 88
+2026-07-15 10:02:38,952 | INFO | 26 articles saved into database.
+2026-07-15 10:02:42,400 | INFO | News exported to CSV: d:\Programming\News_Aggregator_CLI\data\news.csv
+2026-07-15 10:02:46,093 | INFO | News exported to CSV: d:\Programming\News_Aggregator_CLI\data\news.csv
+2026-07-15 10:05:05,842 | INFO | Application Started
+2026-07-15 10:07:38,364 | INFO | News exported to Excel : D:\Programming\News_Aggregator_CLI\data\news.xlsx
+2026-07-15 10:08:16,452 | INFO | News exported to JSON: D:\Programming\News_Aggregator_CLI\data\news.json
+2026-07-15 10:08:25,582 | INFO | Application Closed
+2026-07-15 10:19:38,092 | INFO | Application Started
+2026-07-15 10:19:58,759 | INFO | Fetching latest news...
+2026-07-15 10:19:58,760 | INFO | Fetching news from BBC
+2026-07-15 10:19:58,787 | ERROR | Robots Checker Error: <urlopen error [Errno 11001] getaddrinfo failed>
+2026-07-15 10:19:58,787 | WARNING | Skipping BBC because scraping is not allowed.
+2026-07-15 10:19:58,787 | INFO | Fetching news from Reuters
+2026-07-15 10:19:58,787 | ERROR | Robots Checker Error: <urlopen error [Errno 11001] getaddrinfo failed>
+2026-07-15 10:19:58,787 | WARNING | Skipping Reuters because scraping is not allowed.
+2026-07-15 10:19:58,788 | INFO | Fetching news from CNN
+2026-07-15 10:19:58,788 | ERROR | Robots Checker Error: <urlopen error [Errno 11001] getaddrinfo failed>
+2026-07-15 10:19:58,788 | WARNING | Skipping CNN because scraping is not allowed.
+2026-07-15 10:19:58,788 | INFO | Fetched 0 articles.
+2026-07-15 10:19:58,788 | INFO | Remaining after deduplication : 0
+2026-07-15 10:19:58,789 | INFO | 0 articles saved into database.
+2026-07-15 10:20:35,704 | INFO | Fetching latest news...
+2026-07-15 10:20:35,705 | INFO | Fetching news from BBC
+2026-07-15 10:20:35,712 | ERROR | Robots Checker Error: <urlopen error [Errno 11001] getaddrinfo failed>
+2026-07-15 10:20:35,712 | WARNING | Skipping BBC because scraping is not allowed.
+2026-07-15 10:20:35,713 | INFO | Fetching news from Reuters
+2026-07-15 10:20:35,714 | ERROR | Robots Checker Error: <urlopen error [Errno 11001] getaddrinfo failed>
+2026-07-15 10:20:35,714 | WARNING | Skipping Reuters because scraping is not allowed.
+2026-07-15 10:20:35,714 | INFO | Fetching news from CNN
+2026-07-15 10:20:35,715 | ERROR | Robots Checker Error: <urlopen error [Errno 11001] getaddrinfo failed>
+2026-07-15 10:20:35,716 | WARNING | Skipping CNN because scraping is not allowed.
+2026-07-15 10:20:35,716 | INFO | Fetched 0 articles.
+2026-07-15 10:20:35,716 | INFO | Remaining after deduplication : 0
+2026-07-15 10:20:35,717 | INFO | 0 articles saved into database.
+2026-07-15 10:21:58,963 | INFO | Application Closed
+2026-07-15 10:22:13,227 | INFO | Application Started
+2026-07-15 10:22:16,658 | INFO | Fetching latest news...
+2026-07-15 10:22:16,659 | INFO | Fetching news from BBC
+2026-07-15 10:22:16,906 | INFO | Scraping allowed: https://feeds.bbci.co.uk/news/rss.xml
+2026-07-15 10:22:17,313 | INFO | Request Successful (Attempt 1)
+2026-07-15 10:22:17,333 | INFO | Fetching news from Reuters
+2026-07-15 10:22:17,380 | ERROR | Robots Checker Error: <urlopen error [Errno 11001] getaddrinfo failed>
+2026-07-15 10:22:17,381 | WARNING | Skipping Reuters because scraping is not allowed.
+2026-07-15 10:22:17,381 | INFO | Fetching news from CNN
+2026-07-15 10:22:18,517 | INFO | Scraping allowed: http://rss.cnn.com/rss/edition.rss
+2026-07-15 10:22:19,532 | INFO | Request Successful (Attempt 1)
+2026-07-15 10:22:19,550 | INFO | Fetched 92 articles.
+2026-07-15 10:22:19,550 | INFO | Remaining after deduplication : 88
+2026-07-15 10:22:19,554 | INFO | 0 articles saved into database.
+2026-07-15 10:25:14,932 | INFO | Application Closed
+2026-07-15 10:25:30,339 | INFO | Application Started
+2026-07-15 10:26:14,700 | INFO | Application Closed
+2026-07-15 10:26:25,892 | INFO | Application Started
+2026-07-15 10:27:05,330 | INFO | Application Closed
+2026-07-15 10:27:12,322 | INFO | Application Started
+2026-07-15 10:28:09,136 | INFO | Application Closed
+2026-07-15 10:28:17,286 | INFO | Application Started
+2026-07-15 10:28:21,003 | INFO | Fetching latest news...
+2026-07-15 10:28:21,004 | INFO | Fetching news from BBC
+2026-07-15 10:28:21,485 | INFO | Scraping allowed: https://feeds.bbci.co.uk/news/rss.xml
+2026-07-15 10:28:22,231 | INFO | Request Successful (Attempt 1)
+2026-07-15 10:28:22,248 | INFO | Fetching news from Reuters
+2026-07-15 10:28:22,288 | ERROR | Robots Checker Error: <urlopen error [Errno 11001] getaddrinfo failed>
+2026-07-15 10:28:22,288 | WARNING | Skipping Reuters because scraping is not allowed.
+2026-07-15 10:28:22,288 | INFO | Fetching news from CNN
+2026-07-15 10:28:23,670 | INFO | Scraping allowed: http://rss.cnn.com/rss/edition.rss
+2026-07-15 10:28:24,356 | INFO | Request Successful (Attempt 1)
+2026-07-15 10:28:24,373 | INFO | Fetched 92 articles.
+2026-07-15 10:28:24,373 | INFO | Remaining after deduplication : 88
+2026-07-15 10:28:24,379 | INFO | 0 articles saved into database.
+2026-07-15 10:31:19,797 | INFO | Application Started
+2026-07-15 10:31:30,100 | INFO | Fetching latest news...
+2026-07-15 10:31:30,101 | INFO | Fetching news from BBC
+2026-07-15 10:31:30,457 | INFO | Scraping allowed: https://feeds.bbci.co.uk/news/rss.xml
+2026-07-15 10:31:31,149 | INFO | Request Successful (Attempt 1)
+2026-07-15 10:31:31,170 | INFO | Fetching news from Reuters
+2026-07-15 10:31:31,175 | ERROR | Robots Checker Error: <urlopen error [Errno 11001] getaddrinfo failed>
+2026-07-15 10:31:31,176 | WARNING | Skipping Reuters because scraping is not allowed.
+2026-07-15 10:31:31,176 | INFO | Fetching news from CNN
+2026-07-15 10:31:32,290 | INFO | Scraping allowed: http://rss.cnn.com/rss/edition.rss
+2026-07-15 10:31:33,955 | INFO | Request Successful (Attempt 1)
+2026-07-15 10:31:33,977 | INFO | Fetched 92 articles.
+2026-07-15 10:31:33,977 | INFO | Remaining after deduplication : 88
+2026-07-15 10:31:33,982 | INFO | 0 articles saved into database.
+2026-07-15 10:32:31,264 | INFO | News exported to CSV: d:\Programming\News_Aggregator_CLI\data\news.csv
+2026-07-15 10:32:33,635 | INFO | News exported to Excel : d:\Programming\News_Aggregator_CLI\data\news.xlsx
+2026-07-15 10:32:40,178 | INFO | News exported to JSON: d:\Programming\News_Aggregator_CLI\data\news.json
+2026-07-15 10:32:46,395 | INFO | Application Closed
